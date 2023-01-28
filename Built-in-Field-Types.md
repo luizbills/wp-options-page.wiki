@@ -74,7 +74,7 @@
 
 ## Radio
 
-```
+```php
 [
 	'id' => 'favorite_color',
 	'title' => 'Favorite color',
@@ -92,3 +92,17 @@
 
 ![radio preview](https://user-images.githubusercontent.com/1798830/215271723-c45ded44-519e-4ac4-83f2-828bd9644b66.png)
 
+## Textarea
+
+```php
+[
+	'id' => 'content',
+	'title' => 'Content',
+	'type' => 'textarea',
+	'input_rows' => 10, // optional: the rows attribute (default is 5)
+	'default' => 'Lorem ipsum dolor sit amet.', // optional
+	'description' => 'Lorem ipsum dolor sit amet.', // optional
+]
+```
+
+![textarea preview](https://user-images.githubusercontent.com/1798830/215271829-b8718706-618f-4ce6-aff0-89e5b9aca0c5.png)
