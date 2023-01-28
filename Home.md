@@ -1,3 +1,3 @@
 Welcome to the `WP_Options_Page` documentation!
 
-- [Built-in field types](Field-types)
+- [Built-in field types](Built-in-Field-Types)
