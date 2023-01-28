@@ -1,5 +1,3 @@
-# Built-in Field Types
-
 ## Text
 
 ```php
