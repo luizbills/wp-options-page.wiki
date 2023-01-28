@@ -23,8 +23,6 @@
 	'title' => 'Current Plan',
 	'type' => 'select',
     // the select options are an array of keys and values
-    // array keys are the "option value attribute"
-    // array values are the "option visible text"
 	'options' => [
 		'plan-1' => 'Free',
 		'plan-2' => 'Pro',
@@ -63,8 +61,6 @@
 	'title' => 'Favorite fruits',
 	'type' => 'checkboxes',
     // the checkbox group is an array of keys and values
-    // array keys are the "option value attribute"
-    // array values are the "checkbox label"
 	'options' => [
 		'banana' => 'Banana',
 		'apple' => 'Apple',
@@ -76,4 +72,23 @@
 ```
 ![checkboxes preview](https://user-images.githubusercontent.com/1798830/215271372-4a89d5af-6fba-4395-959d-5384bd1ebafb.png)
 
+## Radio
+
+```
+[
+	'id' => 'favorite_color',
+	'title' => 'Favorite color',
+	'type' => 'radio',
+    // the radio group is an array of keys and values
+	'options' => [
+		'red' => 'Red',
+		'blue' => 'Blue',
+		'cyan' => 'Cyan'
+	],
+	'default' => 'blue', // optional
+	'description' => 'Lorem ipsum dolor sit amet.' // optional
+],
+```
+
+![radio preview](https://user-images.githubusercontent.com/1798830/215271723-c45ded44-519e-4ac4-83f2-828bd9644b66.png)
 
