@@ -47,12 +47,13 @@
 	'id' => 'send_email',
 	'title' => 'Send emails',
 	'type' => 'checkbox',
+    'label' => 'Yes', // optional (default is "Enable")
 	'default' => true, // optional: true = checked (default is false)
 	'description' => 'Lorem ipsum dolor sit amet.' // optional
 ]
 ```
 
-![checkbox preview](https://user-images.githubusercontent.com/1798830/215271195-e6caac0f-c787-42b2-bc6c-690f286f0dac.png)
+![checkbox preview](https://user-images.githubusercontent.com/1798830/215271500-323f0d36-2682-4032-a33a-fdac2c88d331.png)
 
 ## Checkboxes
 
