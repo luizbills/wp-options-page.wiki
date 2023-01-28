@@ -13,7 +13,7 @@
 ]
 ```
 
-![text field preview](https://user-images.githubusercontent.com/1798830/215268885-5a88551b-3f33-4c46-96a2-dc22ec40b396.png)
+![text preview](https://user-images.githubusercontent.com/1798830/215268885-5a88551b-3f33-4c46-96a2-dc22ec40b396.png)
 
 ## Select
 
@@ -36,5 +36,43 @@
 ]
 ```
 
-![select field preview](https://user-images.githubusercontent.com/1798830/215269541-91078e3a-57b0-4035-9c2a-322b467e56ad.png)
+![select preview](https://user-images.githubusercontent.com/1798830/215269541-91078e3a-57b0-4035-9c2a-322b467e56ad.png)
+
+## Checkbox
+
+**Note**: this field renders only one checkbox. For multiple checkbox use the `checkboxes` field (see below).
+
+```php
+[
+	'id' => 'send_email',
+	'title' => 'Send emails',
+	'type' => 'checkbox',
+	'default' => true, // optional: true = checked (default is false)
+	'description' => 'Lorem ipsum dolor sit amet.' // optional
+]
+```
+
+![checkbox preview](https://user-images.githubusercontent.com/1798830/215271195-e6caac0f-c787-42b2-bc6c-690f286f0dac.png)
+
+## Checkboxes
+
+```php
+[
+	'id' => 'favorite_fruits',
+	'title' => 'Favorite fruits',
+	'type' => 'checkboxes',
+    // the checkbox group is an array of keys and values
+    // array keys are the "option value attribute"
+    // array values are the "checkbox label"
+	'options' => [
+		'banana' => 'Banana',
+		'apple' => 'Apple',
+		'orange' => 'Orange'
+	],
+	'default' => [ 'banana', 'apple' ], // optional (always use a array of option keys)
+	'description' => 'Lorem ipsum dolor sit amet.' // optional
+]
+```
+![checkboxes preview](https://user-images.githubusercontent.com/1798830/215271372-4a89d5af-6fba-4395-959d-5384bd1ebafb.png)
+
 
