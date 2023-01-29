@@ -99,9 +99,10 @@
 	'id' => 'content',
 	'title' => 'Content',
 	'type' => 'textarea',
-	'input_rows' => 10, // optional: the rows attribute (default is 5)
 	'default' => 'Lorem ipsum dolor sit amet.', // optional
 	'description' => 'Lorem ipsum dolor sit amet.', // optional
+	'class' => '', // optional: default is "large-text"
+	'rows' => 10, // optional: the rows attribute (default is 5)
 ]
 ```
 
