@@ -155,3 +155,6 @@ By default, every page will have a submit button inserted at the bottom.
 	'class' => '', // optional (default is "button button-primary")
 ]
 ```
+
+![Submit preview](https://user-images.githubusercontent.com/1798830/215564955-5a6139c4-d473-4a1a-8504-37f8eb76fc67.png)
+
