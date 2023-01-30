@@ -1,3 +1,5 @@
+# Input fields
+
 ## Text
 
 ```php
@@ -107,3 +109,49 @@
 ```
 
 ![textarea preview](https://user-images.githubusercontent.com/1798830/215271829-b8718706-618f-4ce6-aff0-89e5b9aca0c5.png)
+
+# Visual fields
+
+## Title
+
+This field generates a `<h1>` title with a optional description. 
+
+By default, every page will have a title inserted at the top.
+
+```php
+[
+	'type' => 'title',
+	'title' => 'Hello World',
+	'description' => 'Lorem ipsum dolor sit amet.', // optional
+]
+```
+
+![Title preview](https://user-images.githubusercontent.com/1798830/215562772-ca0153e5-0f1e-4231-9fc4-6addc6cbf249.png)
+
+## Subtitle
+
+This field generates a `<h2>` subtitle with a optional description. Use this field to separate your options in sections.
+
+```php
+[
+	'type' => 'subtitle',
+	'title' => 'Subtitle for another section',
+	'description' => 'Lorem ipsum dolor sit amet.', // optional
+]
+```
+
+![Subtitle preview](https://user-images.githubusercontent.com/1798830/215563098-daee111e-e41e-46ba-b3bf-2e8be369a3ef.png)
+
+## Submit
+
+This field generates submit button. 
+
+By default, every page will have a submit button inserted at the bottom.
+
+```php
+[
+	'type' => 'submit',
+	'title' => '', // optional (default is "Save Changes")
+	'class' => '', // optional (default is "button button-primary")
+]
+```
