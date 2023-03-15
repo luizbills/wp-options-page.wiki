@@ -7,11 +7,14 @@
     'id' => 'phone',
     'type' => 'text',
     'title' => 'Phone',
-    'description' => 'Lorem ipsum dolor sit amet.', // optional
-    'default' => '+55 11 99632-5152', // optional
-    'placeholder' => '+55 99 99999-9999', // optional
-    'input_type' => 'tel', // optional: input type attribute (default is "text")
-    'class' => '', // optional: default is "regular-text"
+
+    // optional
+    'default' => '+55 11 99632-5152', 
+	'attributes' => [
+		'placeholder' => '+55 99 99999-9999',
+    	'type' => 'tel',
+	],
+	'description' => 'Lorem ipsum dolor sit amet.', // optional
 ]
 ```
 
@@ -30,9 +33,13 @@
 		'plan-2' => 'Pro',
 		'plan-3' => 'Business'
 	],
-	'default' => 'plan-2', // optional (default is the first option)
-	'description' => 'Lorem ipsum dolor sit amet.', // optional
-	'class' => '', // optional
+
+    // optional
+	'default' => 'plan-2',
+    'attributes' => [
+        'class' => ''
+    ],
+	'description' => 'Lorem ipsum dolor sit amet.',
 ]
 ```
 
@@ -47,9 +54,11 @@
 	'id' => 'send_email',
 	'title' => 'Send emails',
 	'type' => 'checkbox',
-    'label' => 'Yes', // optional (default is "Enable")
-	'default' => true, // optional: true = checked (default is false)
-	'description' => 'Lorem ipsum dolor sit amet.' // optional
+
+    // optional
+    'label' => 'Yes', // default is "Enable"
+	'default' => true, // default is false (unchecked)
+	'description' => 'Lorem ipsum dolor sit amet.'
 ]
 ```
 
@@ -68,8 +77,10 @@
 		'apple' => 'Apple',
 		'orange' => 'Orange'
 	],
-	'default' => [ 'banana', 'apple' ], // optional (always use a array of option keys)
-	'description' => 'Lorem ipsum dolor sit amet.' // optional
+
+    // optional
+	'default' => [ 'banana', 'apple' ],
+	'description' => 'Lorem ipsum dolor sit amet.'
 ]
 ```
 ![checkboxes preview](https://user-images.githubusercontent.com/1798830/215271372-4a89d5af-6fba-4395-959d-5384bd1ebafb.png)
@@ -101,11 +112,12 @@
 	'id' => 'content',
 	'title' => 'Content',
 	'type' => 'textarea',
-	'default' => 'Lorem ipsum dolor sit amet.', // optional
-	'description' => 'Lorem ipsum dolor sit amet.', // optional
-	'class' => '', // optional: default is "large-text"
-	'rows' => 10, // optional: the rows attribute (default is 5)
-]
+	
+    // optional
+	'attributes' => [
+        'rows' => 5
+    ],
+    'description' => 'Lorem ipsum dolor sit amet.',
 ```
 
 ![textarea preview](https://user-images.githubusercontent.com/1798830/215271829-b8718706-618f-4ce6-aff0-89e5b9aca0c5.png)
@@ -122,25 +134,14 @@ By default, every page will have a title inserted at the top.
 [
 	'type' => 'title',
 	'title' => 'Hello World',
-	'description' => 'Lorem ipsum dolor sit amet.', // optional
+
+    // optional
+    'tag' => 'h3', // default is "h2"
+	'description' => 'Lorem ipsum dolor sit amet.',
 ]
 ```
 
 ![Title preview](https://user-images.githubusercontent.com/1798830/215562772-ca0153e5-0f1e-4231-9fc4-6addc6cbf249.png)
-
-## Subtitle
-
-This field generates a `<h2>` subtitle with a optional description. Use this field to separate your options in sections.
-
-```php
-[
-	'type' => 'subtitle',
-	'title' => 'Subtitle for another section',
-	'description' => 'Lorem ipsum dolor sit amet.', // optional
-]
-```
-
-![Subtitle preview](https://user-images.githubusercontent.com/1798830/215563098-daee111e-e41e-46ba-b3bf-2e8be369a3ef.png)
 
 ## Submit
 
@@ -151,8 +152,9 @@ By default, every page will have a submit button inserted at the bottom.
 ```php
 [
 	'type' => 'submit',
-	'title' => '', // optional (default is "Save Changes")
-	'class' => '', // optional (default is "button button-primary")
+
+    // optional
+	'title' => 'Click to Save', // default is "Save Changes"
 ]
 ```
 
