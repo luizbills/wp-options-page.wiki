@@ -4,6 +4,6 @@ Welcome to the `WP_Options_Page` documentation!
 
 - [Built-in Field Types](Built-in-Field-Types)
 
-- [Scripts & Styles](Scripts-Styles.md)
+- [Scripts & Styles](Scripts-Styles)
 
-- [Creating Custom Fields](Creating-Custom-Fields.md)
+- [Creating Custom Fields](Creating-Custom-Fields)
