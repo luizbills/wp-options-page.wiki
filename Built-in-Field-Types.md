@@ -4,15 +4,15 @@
 
 ```php
 [
-    'id' => 'phone',
-    'type' => 'text',
-    'title' => 'Phone',
+	'id' => 'phone',
+	'type' => 'text',
+	'title' => 'Phone',
 
-    // optional
-    'default' => '+55 11 99632-5152', 
+	// optional
+	'default' => '+55 11 99632-5152',
 	'attributes' => [
 		'placeholder' => '+55 99 99999-9999',
-    	'type' => 'tel',
+		'type' => 'tel',
 	],
 	'description' => 'Lorem ipsum dolor sit amet.', // optional
 ]
@@ -27,18 +27,18 @@
 	'id' => 'plan',
 	'title' => 'Current Plan',
 	'type' => 'select',
-    // the select options are an array of keys and values
+	// the select options are an array of keys and values
 	'options' => [
 		'plan-1' => 'Free',
 		'plan-2' => 'Pro',
 		'plan-3' => 'Business'
 	],
 
-    // optional
+	// optional
 	'default' => 'plan-2',
-    'attributes' => [
-        'class' => ''
-    ],
+	'attributes' => [
+		'class' => ''
+	],
 	'description' => 'Lorem ipsum dolor sit amet.',
 ]
 ```
@@ -55,8 +55,8 @@
 	'title' => 'Send emails',
 	'type' => 'checkbox',
 
-    // optional
-    'label' => 'Yes', // default is "Enable"
+	// optional
+	'label' => 'Yes', // default is "Enable"
 	'default' => true, // default is false (unchecked)
 	'description' => 'Lorem ipsum dolor sit amet.'
 ]
@@ -71,14 +71,14 @@
 	'id' => 'favorite_fruits',
 	'title' => 'Favorite fruits',
 	'type' => 'checkboxes',
-    // the checkbox group is an array of keys and values
+	// the checkbox group is an array of keys and values
 	'options' => [
 		'banana' => 'Banana',
 		'apple' => 'Apple',
 		'orange' => 'Orange'
 	],
 
-    // optional
+	// optional
 	'default' => [ 'banana', 'apple' ],
 	'description' => 'Lorem ipsum dolor sit amet.'
 ]
@@ -92,7 +92,7 @@
 	'id' => 'favorite_color',
 	'title' => 'Favorite color',
 	'type' => 'radio',
-    // the radio group is an array of keys and values
+	// the radio group is an array of keys and values
 	'options' => [
 		'red' => 'Red',
 		'blue' => 'Blue',
@@ -112,12 +112,12 @@
 	'id' => 'content',
 	'title' => 'Content',
 	'type' => 'textarea',
-	
-    // optional
+
+	// optional
 	'attributes' => [
-        'rows' => 5
-    ],
-    'description' => 'Lorem ipsum dolor sit amet.',
+		'rows' => 5
+	],
+	'description' => 'Lorem ipsum dolor sit amet.',
 ```
 
 ![textarea preview](https://user-images.githubusercontent.com/1798830/215271829-b8718706-618f-4ce6-aff0-89e5b9aca0c5.png)
@@ -126,7 +126,7 @@
 
 ## Title
 
-This field generates a `<h1>` title with a optional description. 
+This field generates a `<h1>` title with a optional description.
 
 By default, every page will have a title inserted at the top.
 
@@ -135,8 +135,8 @@ By default, every page will have a title inserted at the top.
 	'type' => 'title',
 	'title' => 'Hello World',
 
-    // optional
-    'tag' => 'h3', // default is "h2"
+	// optional
+	'tag' => 'h3', // default is "h2"
 	'description' => 'Lorem ipsum dolor sit amet.',
 ]
 ```
@@ -145,7 +145,7 @@ By default, every page will have a title inserted at the top.
 
 ## Submit
 
-This field generates submit button. 
+This field generates submit button.
 
 By default, every page will have a submit button inserted at the bottom.
 
@@ -153,7 +153,7 @@ By default, every page will have a submit button inserted at the bottom.
 [
 	'type' => 'submit',
 
-    // optional
+	// optional
 	'title' => 'Click to Save', // default is "Save Changes"
 ]
 ```
