@@ -126,7 +126,7 @@
 
 ## Title
 
-This field generates a `<h1>` title with a optional description.
+This field generates a title with a optional description.
 
 By default, every page will have a title inserted at the top.
 
